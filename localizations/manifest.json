@@ -1,5 +1,5 @@
 {
-  "version": "7f0973eaf30d9a8546e2e5123cde73bbae124727d0ac8d3c2da2a818ac72c8f4",
+  "version": "08ce146c871c49a9552eee61dc5f5f3d2daea2564f40bcf0aaf93f906e6da7aa",
   "files": [
     {
       "path": "actiongroups_loc.csv",
@@ -15,8 +15,8 @@
     },
     {
       "path": "experiments_loc.csv",
-      "sha256": "d103f542743cd91b37350837f179685832734325693821e8d2170cf6f894e3db",
-      "bytes": 346882,
+      "sha256": "ad451afcbb7cf1f6b3a37101cc9b90657849c0d1288a268b313d8972babc064e",
+      "bytes": 347429,
       "order": 2
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "path": "missions_loc.csv",
-      "sha256": "86175e1fec3f71cf3e483074653056eccba1f7be7e5ff245e46f593ca03dc0f2",
-      "bytes": 470845,
+      "sha256": "6062e1c977b170a2a08d54dc0c77b7eefc8c67874c56a7f3a0f027382149d9ca",
+      "bytes": 470844,
       "order": 5
     },
     {
@@ -45,14 +45,14 @@
     },
     {
       "path": "partmodules_loc.csv",
-      "sha256": "17dc2ef1bd0ee072729980aa0c9e2d76e0afcff58fd536cf4f98fa1161fbad40",
-      "bytes": 51693,
+      "sha256": "d90a71e6959cd0289c328baeeccdbbf6e8d97175f590a5bce6dec2aad65044a7",
+      "bytes": 55342,
       "order": 7
     },
     {
       "path": "parts_loc.csv",
-      "sha256": "424eeb19e22bc9f1d363f6fe727cffe76d08e872e9788f25bc7fff8d5199968b",
-      "bytes": 761637,
+      "sha256": "814b9829d9b0308ca3f78bbe0cac3047c35831616560a8f9f18e6e2f43fef031",
+      "bytes": 774735,
       "order": 8
     },
     {
@@ -99,8 +99,8 @@
     },
     {
       "path": "ui_map_loc.csv",
-      "sha256": "fc9e161fe912b9d5faed3f1baac32715e0d91e370794bd0ddd9eaa097b8994a7",
-      "bytes": 38749,
+      "sha256": "8f3ed2a95d86ddc402a8ab88767cfe4380cf8c28bb51fd177e72184efcece4c8",
+      "bytes": 40698,
       "order": 16
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "path": "ui_settings_loc.csv",
-      "sha256": "aff97eeaba75de31965948c4834adc6406bbd89d46e73f76025dfd338471b078",
-      "bytes": 480442,
+      "sha256": "8db1e78ca5b180f1d33df19e966bef951d6d50ea271fff1abae5fc1260ab1cd4",
+      "bytes": 481442,
       "order": 19
     },
     {
@@ -135,8 +135,8 @@
     },
     {
       "path": "ui_vab_loc.csv",
-      "sha256": "8cc31f6c192000405eca132e19c2fe683111a9ed7ef5bc75d7f387fb59ac0eb0",
-      "bytes": 55224,
+      "sha256": "1cf89dc89d0253d6e11b0d140f29002acdf1173d7aff77cbb2ef3cfbe08cdfaf",
+      "bytes": 59687,
       "order": 22
     },
     {
