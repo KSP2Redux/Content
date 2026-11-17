@@ -1,5 +1,5 @@
 {
-  "version": "04604684857aad6bc59a97d825f04ff47582488a93b3990c035dc8a1d6c8be35",
+  "version": "fd599833e97a0672a3eb7ab877f94483c8d860327e275d78e30353fda98f57ee",
   "files": [
     {
       "path": "actiongroups_loc.csv",
@@ -45,14 +45,14 @@
     },
     {
       "path": "partmodules_loc.csv",
-      "sha256": "155c0aa4f4f01b022c296746bb969c97a8f8843d6c2f7c0f6ae054aa627bf425",
-      "bytes": 55462,
+      "sha256": "2a14a37a71dc2f36f2f0e39e193ca032a9c978c37fdc8179b71150208237d297",
+      "bytes": 55510,
       "order": 7
     },
     {
       "path": "parts_loc.csv",
-      "sha256": "7ce224b422861d09958facb1a730b3a86df6a75022edf030a1ad399b47e6d0fc",
-      "bytes": 762195,
+      "sha256": "54bf6e0d43703b3e48ad41f3671ebeb6be131867319e7d0dbdf517b5c6373e4e",
+      "bytes": 800457,
       "order": 8
     },
     {
