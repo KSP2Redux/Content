@@ -1,5 +1,5 @@
 {
-  "version": "fd599833e97a0672a3eb7ab877f94483c8d860327e275d78e30353fda98f57ee",
+  "version": "6ec20e1ed2b34a2ba832751dfe9d1ebabec8ba0000588b3e488a07c29671ac63",
   "files": [
     {
       "path": "actiongroups_loc.csv",
@@ -15,8 +15,8 @@
     },
     {
       "path": "experiments_loc.csv",
-      "sha256": "ad451afcbb7cf1f6b3a37101cc9b90657849c0d1288a268b313d8972babc064e",
-      "bytes": 347429,
+      "sha256": "205f0faeaa092995b873462db02128d404e96fd80f698792ff224590b2ea2816",
+      "bytes": 347532,
       "order": 2
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "path": "parts_loc.csv",
-      "sha256": "54bf6e0d43703b3e48ad41f3671ebeb6be131867319e7d0dbdf517b5c6373e4e",
-      "bytes": 800457,
+      "sha256": "e08d8c4759fbc560f92160fd3f18d3af995b52daa6c17549fd589c8fee8e632b",
+      "bytes": 802232,
       "order": 8
     },
     {
@@ -69,14 +69,14 @@
     },
     {
       "path": "tutorials_loc.csv",
-      "sha256": "d9a0d0d04c4ed933b62e521cc0487182f362ed62202880384fd1a603989db372",
-      "bytes": 411833,
+      "sha256": "ba72cb462776640444441891e18ebb5a468f167064ab6bcf5621ff43186da1ca",
+      "bytes": 421524,
       "order": 11
     },
     {
       "path": "ui_escapemenu_loc.csv",
-      "sha256": "25d16f1ad3f6654f7103006350b8b0bd087961d8ba6b4d57dc9a590fab6a2979",
-      "bytes": 5919,
+      "sha256": "769134db0e25cedf5f062a19f047a3766f3fb6a1fa5e2f6000a84471e1902e9d",
+      "bytes": 7012,
       "order": 12
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "path": "ui_settings_loc.csv",
-      "sha256": "4083231da735df6eb3a73381282ac34ddbbdde451233d1679b0f54e6af9deaf9",
-      "bytes": 482964,
+      "sha256": "6712ccc3c3d7928cec7d284ac136170a912bdc953577a15380c188f4d2ababf1",
+      "bytes": 488926,
       "order": 19
     },
     {
@@ -135,8 +135,8 @@
     },
     {
       "path": "ui_vab_loc.csv",
-      "sha256": "76c658a229fcac23b308cfec21c6b24e9e14a27c11a26054bb2f22b486f829a5",
-      "bytes": 59820,
+      "sha256": "22764f3673aee31a87f144995dc8349047d93da331b9098386c813d385014232",
+      "bytes": 60623,
       "order": 22
     },
     {
