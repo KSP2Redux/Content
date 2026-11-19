@@ -1,5 +1,5 @@
 {
-  "version": "6ec20e1ed2b34a2ba832751dfe9d1ebabec8ba0000588b3e488a07c29671ac63",
+  "version": "24d89abb4322b350a8d268808e2c05b1f44a41285a89d1835a346d1942088d94",
   "files": [
     {
       "path": "actiongroups_loc.csv",
@@ -15,8 +15,8 @@
     },
     {
       "path": "experiments_loc.csv",
-      "sha256": "205f0faeaa092995b873462db02128d404e96fd80f698792ff224590b2ea2816",
-      "bytes": 347532,
+      "sha256": "2973d0207a91fc3cc24ac9ebdad36c9b1a4b31e94ccf0624843eb13fc0b7c3b0",
+      "bytes": 350077,
       "order": 2
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "path": "parts_loc.csv",
-      "sha256": "e08d8c4759fbc560f92160fd3f18d3af995b52daa6c17549fd589c8fee8e632b",
-      "bytes": 802232,
+      "sha256": "8e938ef5c03f10276c4ea3c772bfac06134762cacde6be7521dc12f05e9c2c9d",
+      "bytes": 802236,
       "order": 8
     },
     {
@@ -75,8 +75,8 @@
     },
     {
       "path": "ui_escapemenu_loc.csv",
-      "sha256": "769134db0e25cedf5f062a19f047a3766f3fb6a1fa5e2f6000a84471e1902e9d",
-      "bytes": 7012,
+      "sha256": "ff7469016f1df60ac1e36fa3ad3a29e0019c4a07d238a6c3ee245c8cbdac2266",
+      "bytes": 7009,
       "order": 12
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "path": "ui_settings_loc.csv",
-      "sha256": "6712ccc3c3d7928cec7d284ac136170a912bdc953577a15380c188f4d2ababf1",
-      "bytes": 488926,
+      "sha256": "cdbae59d138fd3387188388790a5f9fcbe3ae9acce7d4c7ca6d1f328b899d436",
+      "bytes": 488872,
       "order": 19
     },
     {
