@@ -124,7 +124,7 @@ Redux/BugReporter/ReportSent,Text,,Report Sent Successfully!,Rapport envoyé ave
 Redux/BugReporter/SelectAttachment,Text,,Select Attachment,Sélectionnez la pièce-jointe,Seleziona allegato,Select Attachment,Select Attachment,添付ファイルを選択,Select Attachment,Select Attachment,Прикрепить файл,选择附着点,Selecionar Anexo,Select Attachment,Select Attachment,Select Attachment,Select Attachment,Select Attachment,,Localized
 Redux/BugReporter/AttachmentFailed,Text,,File too large or inaccessible.,Fichier trop volumineux ou inaccessible.,File troppo grande o inaccessibile,File too large or inaccessible.,File too large or inaccessible.,ファイルが大きすぎるか、アクセスできません。,File too large or inaccessible.,File too large or inaccessible.,Файл слишком большой или недоступен.,文件过大或无法访问。,Arquivo muito grande ou inacessível.,File too large or inaccessible.,File too large or inaccessible.,File too large or inaccessible.,File too large or inaccessible.,File too large or inaccessible.,,Localized
 Redux/BugReporter/MissingFields,Text,,Please fill in all required fields (*).,Veuillez remplir tous les champs obligatoires (*).,Compila i campi obbligatori (*),Please fill in all required fields (*).,Please fill in all required fields (*).,必須項目（*）をすべて入力してください。,Please fill in all required fields (*).,Please fill in all required fields (*).,"Пожалуйста, заполните все обязательные поля (*).",请填写所有必填字段（*）。,"Por favor, preencha todos os campos obrigatórios (*).",Please fill in all required fields (*).,Please fill in all required fields (*).,Please fill in all required fields (*).,Please fill in all required fields (*).,Please fill in all required fields (*).,,Localized
-Redux/BugReporter/Description,Text,,Description *,Description *,Descrizione *,Description *,Description *,説明 *,Description *,Description *,Описание *,描述*,Description *,Description *,Description *,Description *,Description *,Description *,,Localized
+Redux/BugReporter/Description,Text,,Description *,Description *,Descrizione *,Description *,Description *,説明 *,Description *,Description *,Описание *,描述*,Descrição *,Description *,Description *,Description *,Description *,Description *,,Localized
 Redux/BugReporter/DescriptionField,Text,,"What did you observe? 
 What did you expect?
 Was there anything you were doing prior to the bug occuring? 
@@ -155,10 +155,10 @@ You can include additional information if you think it is useful.","Что вы 
 Вы можете добавить дополнительную информацию, если считаете её полезной.","你观察到了什么？
 你期望发生什么？
 在出现该bug之前，你正在做什么？
-你可以附上其他你认为有用的信息。","What did you observe? 
-What did you expect?
-Was there anything you were doing prior to the bug occuring? 
-You can include additional information if you think it is useful.","What did you observe? 
+你可以附上其他你认为有用的信息。","O que você observou?
+O que você esperava que acontecesse?
+Você estava fazendo alguma coisa antes do erro ocorrer?
+Você pode incluir informações adicionais, caso ache que sejam úteis.","What did you observe? 
 What did you expect?
 Was there anything you were doing prior to the bug occuring? 
 You can include additional information if you think it is useful.","What did you observe? 
@@ -174,6 +174,6 @@ You can include additional information if you think it is useful.","What did you
 What did you expect?
 Was there anything you were doing prior to the bug occuring? 
 You can include additional information if you think it is useful.",,Localized
-Application/Performance/Smoothed,Text,,Smoothed,Lissé,Livellato,Smoothed,Smoothed,平滑化,Smoothed,Smoothed,Сглаженно,平滑,Smoothed,Smoothed,Smoothed,Smoothed,Smoothed,Smoothed,,Localized
-Application/Performance/Realtime,Text,,Realtime,Temps réel,In tempo reale,Realtime,Realtime,リアルタイム,Realtime,Realtime,В режиме реального времени,实时,Realtime,Realtime,Realtime,Realtime,Realtime,Realtime,,Localized
-Application/Performance/Bottleneck/FrameRateLimited,Text,,Frame limit,Limite de FPS,Limite FPS,Frame limit,Frame limit,FPS制限,Frame limit,Frame limit,Ограничение частоты кадров,帧数限制,Frame limit,Frame limit,Frame limit,Frame limit,Frame limit,Frame limit,,Localized
+Application/Performance/Smoothed,Text,,Smoothed,Lissé,Livellato,Smoothed,Smoothed,平滑化,Smoothed,Smoothed,Сглаженно,平滑,Suavizado,Smoothed,Smoothed,Smoothed,Smoothed,Smoothed,,Localized
+Application/Performance/Realtime,Text,,Realtime,Temps réel,In tempo reale,Realtime,Realtime,リアルタイム,Realtime,Realtime,В режиме реального времени,实时,Tempo real,Realtime,Realtime,Realtime,Realtime,Realtime,,Localized
+Application/Performance/Bottleneck/FrameRateLimited,Text,,Frame limit,Limite de FPS,Limite FPS,Frame limit,Frame limit,FPS制限,Frame limit,Frame limit,Ограничение частоты кадров,帧数限制,Limite de quadros,Frame limit,Frame limit,Frame limit,Frame limit,Frame limit,,Localized
