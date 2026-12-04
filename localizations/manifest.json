@@ -1,5 +1,5 @@
 {
-  "version": "d38c20b3174cf1f27142cf15f3a695bf131706109e63e755b34d3a90cb228771",
+  "version": "6294c1869f642dd270151b214734e15e462d43e7c708f0e8645a62ef532c44d1",
   "files": [
     {
       "path": "actiongroups_loc.csv",
@@ -63,8 +63,8 @@
     },
     {
       "path": "technodes_loc.csv",
-      "sha256": "8d2f0c20e709d567cb8f7711fb3824ffca347d1240cb73ac9faa57490598864e",
-      "bytes": 30769,
+      "sha256": "115259f1f2e81db6f2cfdc79dfac81abb29873c23d0a87cc386d5e54639accba",
+      "bytes": 30776,
       "order": 10
     },
     {
@@ -81,7 +81,7 @@
     },
     {
       "path": "ui_flight_loc.csv",
-      "sha256": "001f6c4cf7093c914d73fd55b8ff6cd9c654c480b308e9bd0fc62371760a2524",
+      "sha256": "b8f7595ff8e497b5753bc071ee40b4f01231a107e89841eacfd35ee6852519da",
       "bytes": 80392,
       "order": 13
     },
@@ -117,8 +117,8 @@
     },
     {
       "path": "ui_settings_loc.csv",
-      "sha256": "045a3866efc4c1954881e0df4c14d3a77cbd63d7b13336b6dc288986a5a2e0f4",
-      "bytes": 499038,
+      "sha256": "bf15b90bae50750d99369b557e1fcdeab176b05a0f4418f954802ad68f9626a3",
+      "bytes": 499034,
       "order": 19
     },
     {
