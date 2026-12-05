@@ -2569,11 +2569,11 @@ Tutorials/tutorial_4.3.25,Text,,"Before we launch, there's one more thing we can
 Any rocket with a control point provides your vehicle with the latest in rocketry technology called <b><color=#FFA114><cspace=-.1>Stability Assist System</cspace></color></b> or <b><color=#FFA114><cspace=-.1>SAS</cspace></color></b> for short.
 
 While active, <b><color=#FFA114><cspace=-.1>SAS</cspace></color></b> will assist you in keeping your rocket oriented in the direction it's heading, provided it's a stable rocket to begin with. Additionally, it enables you to select various orientations such as prograde, retrograde, etc.","Avant de lancer, il y a une dernière chose qui peut nous aider à stabiliser cette fusée.
-N'importe quelle fusée avec une pièce qui peut contenir des kerbals permet à votre véhicule d'utiliser la dernière technologie de fuséologie appelée <b><color=#FFA114><cspace=-.1>Système d'Assistance à la Stabilité</cspace></color></b> ou pour faire court <b><color=#FFA114><cspace=-.1>SAS</cspace></color></b>.
+N'importe quelle fusée avec un point de contrôle permet à votre véhicule d'utiliser la dernière technologie de fuséologie appelée <b><color=#FFA114><cspace=-.1>Système d'Assistance à la Stabilité</cspace></color></b> ou pour faire court <b><color=#FFA114><cspace=-.1>SAS</cspace></color></b>.
 
 
 Lorsqu'actif, le <b><color=#FFA114><cspace=-.1>SAS</cspace></color></b> vous assistera pour garder votre fusée orienté dans la direction vers laquelle elle pointe, sous réserve que cette fusée soit stable pour commencer. Qui plus est, il vous permet de sélectionner différentes orientations telles que prograde, rétrograde, etc.","Prima del lancio, c'è un'ultima risorsa che possiamo usare per aiutarci a stabilizzare questo razzo.
-Qualsiasi razzo dotato di un componente in grado di ospitare Kerbal fornisce ai tuoi veicoli la più recente tecnologia missilistica, chiamata <b><color=#FFA114><cspace=-.1>Sistema d'Assistenza alla Stabilità</cspace></color></b> o <b><color=#FFA114><cspace=-.1>SAS</cspace></color></b> in breve
+Qualsiasi razzo dotato di una capsula di controllo fornisce ai tuoi veicoli la più recente tecnologia aerospaziale, chiamata <b><color=#FFA114><cspace=-.1>Sistema d'Assistenza alla Stabilità</cspace></color></b> o <b><color=#FFA114><cspace=-.1>SAS</cspace></color></b> in breve
 
 
 Quando è attivo, il <b><color=#FFA114><cspace=-.1>SAS</cspace></color></b> ti aiuterà a mantenere il razzo orientato nella direzione in cui sta procedendo, a patto che il vettore sia già stabile di partenza. Inoltre, ti permette di selezionare vari assetti come prograde, retrograde, ecc","Before we launch, there's one more thing we can use to help us stabilize this rocket. 
@@ -2703,7 +2703,7 @@ Tutorials/tutorial_4.3.30,Text,,"Tutorial complete! You have learned:
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Shorter vehicles are prone to flipping more often.
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Fins are invaluable when it comes to stabilizing rockets.
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> How to make stable rockets.","Tutoriel complété ! Vous avez appris que :
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> How to make stable rockets.","Didacticiel complété ! Vous avez appris que :
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Les véhicules courts se retournent plus souvent.
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Les ailettes sont indispensables pour stabilser une fusée.
@@ -2867,7 +2867,7 @@ And we won't need any Kerbals on board because the rocket will be controlled by 
 Tutorials/tutorial_4.5.3,Text,,"First, we need a probe core (also called a ""Remote Guidance Unit"" in the Part Picker menu) that will control our rocket.
 You can think of it as a robotic pilot!
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Command Pod category in the Part Picker menu.","D'abord, nous avons besoin d'un noyau de sonde (aussi appelé module de guidage à distance dans le sélecteur de pièces) qui contrôlera notre fusée.
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Command Pod category in the Part Picker menu.","D'abord, nous avons besoin d'un noyau de sonde (aussi appelé module de guidage à distance dans le sélectionneur de pièces) qui contrôlera notre fusée.
 Vous pouvez l'immaginer comme un pilote robotique !
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Sélectionnez la catégorie Capsule de commande dans le sélectionneur de pièces.","Per prima cosa ci serve un nucleo sonda (chiamato anche ""Unità di guida remota"" nel menu Selezionatore Parti) che controllerà il nostro razzo
@@ -2951,11 +2951,11 @@ Tutorials/tutorial_4.5.6,Text,,"For that probe, we'll use an antenna that can co
 
 The Communotron HG-55 is perfect for that. It's even retractable, so it won't be damaged during lift-off!
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Communotron HG-55 in the Parts Picker menu.","For that probe, we'll use an antenna that can contact Kerbin from Duna or Eve.
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Communotron HG-55 in the Parts Picker menu.","Pour cette sonde nous utiliserons une antenne qui peut se connecter à Kerbin depuis Duna ou Eve.
 
-The Communotron HG-55 is perfect for that. It's even retractable, so it won't be damaged during lift-off!
+Le Communitron HG-55 est parfait pour ça. Il est même rétractable, comme ça il sera pas endommagé au décollage !
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Communotron HG-55 in the Parts Picker menu.","Per quella sonda useremo un'antenna in grado di comunicare con Kerbin da Duna o Eve
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Sélectionnez le Communitron HG-55 dans le menu de sélection des pièces.","Per quella sonda useremo un'antenna in grado di comunicare con Kerbin da Duna o Eve
 
 La Communotron HG-55 è perfetta per questo scopo. È persino retrattile, così non subirà danni durante il decollo!
 
@@ -3014,9 +3014,9 @@ The Communotron HG-55 is perfect for that. It's even retractable, so it won't be
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Communotron HG-55 in the Parts Picker menu.",,Localized
 Tutorials/tutorial_4.5.7,Text,,"We'll be decoupling all parts of this rocket except for the probe core itself, so we want to make sure the antenna is attached to it rather than another part of the rocket.
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Attach the Communotron HG-55 Antenna to the probe core.","We'll be decoupling all parts of this rocket except for the probe core itself, so we want to make sure the antenna is attached to it rather than another part of the rocket.
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Attach the Communotron HG-55 Antenna to the probe core.","Nous découplerons toutes les pièces de cette fusée excepté le noyau de sonde, nous voulons donc nous assurer que l'antenne y est attaché plutôt qu'à une autre pièce de la fusée.
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Attach the Communotron HG-55 Antenna to the probe core.","Disaccoppieremo tutte le parti di questo razzo tranne il nucleo sonda stesso, quindi dobbiamo assicurarci che l'antenna sia fissata ad esso anziché a un altro componente del razzo
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Attachez l'antenne Communitron HG-55 au noyau de sonde.","Disaccoppieremo tutte le parti di questo razzo tranne il nucleo sonda stesso, quindi dobbiamo assicurarci che l'antenna sia fissata ad esso anziché a un altro componente del razzo
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Fissa l'antenna Communotron HG-55 al nucleo sonda","We'll be decoupling all parts of this rocket except for the probe core itself, so we want to make sure the antenna is attached to it rather than another part of the rocket.
 
@@ -3046,8 +3046,8 @@ Tutorials/tutorial_4.5.7,Text,,"We'll be decoupling all parts of this rocket exc
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Attach the Communotron HG-55 Antenna to the probe core.",,Localized
 Tutorials/tutorial_4.5.8,Text,,"To power our probe, we will need a way to produce energy, 
-and for a probe like this, solar energy will be perfect!","To power our probe, we will need a way to produce energy, 
-and for a probe like this, solar energy will be perfect!","Per alimentare la nostra sonda abbiamo bisogno di produrre energia...
+and for a probe like this, solar energy will be perfect!","Pour alimenter notre sonde nous allons avoir besoin d'une source d'énergie,
+et pour une sonde comme celle là, l'énergie solaire sera parfaite !","Per alimentare la nostra sonda abbiamo bisogno di produrre energia...
 e per una sonda come questa l'energia solare sarà perfetta!","To power our probe, we will need a way to produce energy, 
 and for a probe like this, solar energy will be perfect!","To power our probe, we will need a way to produce energy, 
 and for a probe like this, solar energy will be perfect!","探査機を動かすにはエネルギーを生み出す手段が必要ですが、
@@ -3066,11 +3066,11 @@ Tutorials/tutorial_4.5.9,Text,,"It would be best to have 2 batteries and 2 solar
 
 To make sure it's symmetrical, click on the symmetry mode button and select the 2x symmetry mode!
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Choose 2x symmetry. ","It would be best to have 2 batteries and 2 solar panels, so that our probe is symmetrical and balanced.
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Choose 2x symmetry. ","Il serait préférable d'avoir 2 batteries et 2 panneaux solaires, pour que notre sonde soit symétrique et équilibrée.
 
-To make sure it's symmetrical, click on the symmetry mode button and select the 2x symmetry mode!
+Pour s'assurer qu'elle est symétrique, appuyez sur le bouton pour les modes de symétrie et sélectionnez les mode de symétrie 2x !
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Choose 2x symmetry. ","La cosa migliore sarebbe avere 2 batterie e 2 pannelli solari, così che la nostra sonda sia simmetrica e bilanciata
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Choisissez la symétrie 2x. ","La cosa migliore sarebbe avere 2 batterie e 2 pannelli solari, così che la nostra sonda sia simmetrica e bilanciata
 
 Per assicurarti che sia simmetrica, fai clic sul pulsante della modalità Simmetria e seleziona la simmetria 2x!
 
@@ -3129,9 +3129,9 @@ To make sure it's symmetrical, click on the symmetry mode button and select the 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Choose 2x symmetry. ",,Localized
 Tutorials/tutorial_4.5.10,Text,,"Now, let's place the batteries!
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the electrical category.","Now, let's place the batteries!
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the electrical category.","Maintenant, plaons des batteries !
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the electrical category.","Bene, piazziamo le batterie!
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Sélectionnez la catégorie électrique.","Bene, piazziamo le batterie!
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Seleziona la categoria Alimentazione","Now, let's place the batteries!
 
@@ -3164,11 +3164,11 @@ Tutorials/tutorial_4.5.11,Text,,"For a probe like this, which will have onboard 
 
 Smaller ones, such as the Z-100 Battery, will be more than enough!
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Z-100 Battery in the Parts Picker menu.","For a probe like this, which will have onboard electricity production, we do not need large batteries.
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Z-100 Battery in the Parts Picker menu.","Pour une sonde comme celle-ci, qui aura une production électrique embarquée, nous n'avons pas besoin de grandes batteries.
 
-Smaller ones, such as the Z-100 Battery, will be more than enough!
+Des petites, comme la batterie Z-100, seront plus que suffisantes !
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Z-100 Battery in the Parts Picker menu.","Per una sonda di questo tipo, dotata di produzione di elettricità a bordo, non servono batterie grandi
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Sélectionnez la batterie Z-100 dans le menu de sélection des pièces.","Per una sonda di questo tipo, dotata di produzione di elettricità a bordo, non servono batterie grandi
 
 Modelli piccoli, come la batteria Z-100, saranno più che sufficienti!
 
@@ -3225,16 +3225,16 @@ Smaller ones, such as the Z-100 Battery, will be more than enough!
 Smaller ones, such as the Z-100 Battery, will be more than enough!
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the Z-100 Battery in the Parts Picker menu.",,Localized
-Tutorials/tutorial_4.5.12,Text,,"<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Ora, posiziona la batteria Z-100 sullo scafo! (La posizione migliore è sulla fusoliera)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> さあ、コアに「Z-100バッテリー」を設置しましょう！（側面に設置するのが最適です。）","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> 现在，将Z-100电池放在探测核心上！（最好的位置是放在它的侧面。）","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)",,Localized
+Tutorials/tutorial_4.5.12,Text,,"<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Maintenant, placez la batterie Z-100 sur le noyau ! (le meilleur endroit serait sur le côté).","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Ora, posiziona la batteria Z-100 sullo scafo! (La posizione migliore è sulla fusoliera)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> さあ、コアに「Z-100バッテリー」を設置しましょう！（側面に設置するのが最適です。）","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> 现在，将Z-100电池放在探测核心上！（最好的位置是放在它的侧面。）","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the Z-100 Battery on the core! (The best place would be on its side.)",,Localized
 Tutorials/tutorial_4.5.13,Text,,"And finally, we can place the solar panel to produce electricity.
 
 We need to keep in mind that the farther we are from Kerbol, the less electricity we will produce.
 
-But don't worry, for a small probe like this, we will produce enough even while orbiting Eeloo!","And finally, we can place the solar panel to produce electricity.
+But don't worry, for a small probe like this, we will produce enough even while orbiting Eeloo!","Et enfin, nous pouvons placer le panneau solaire pour produire de l'électricité.
 
-We need to keep in mind that the farther we are from Kerbol, the less electricity we will produce.
+Nous devons garder à l'esprit que plus nous sommes loin de Kerbol, moins nous produirons d'électricité.
 
-But don't worry, for a small probe like this, we will produce enough even while orbiting Eeloo!","E infine, possiamo posizionare i pannelli solari per produrre elettricità
+Mais ne vous inquiétez pas, pour une petite sonde comme celle-ci, même en orbitant Eeloo nous produirions suffisamment d'électricité !","E infine, possiamo posizionare i pannelli solari per produrre elettricità
 
 Dobbiamo tenere a mente che più saremo lontani da Kerbol, meno elettricità produrremo
 
@@ -3295,11 +3295,11 @@ Tutorials/tutorial_4.5.14,Text,,"For that, we'll use a small, retractable solar 
 
 The OX-10C Solar Panel will be perfect for that task!
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the OX-10C Solar Panel in the Parts Picker menu.","For that, we'll use a small, retractable solar panel so it's not too heavy to lift!
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the OX-10C Solar Panel in the Parts Picker menu.","Pour ce faire, nous utiliserons un panneau solaire petit et rétractable pour qu'il ne soit pas trop lourd à porter !
 
-The OX-10C Solar Panel will be perfect for that task!
+Le panneau solaire OX-10C sera parfait pour cette tâche !
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the OX-10C Solar Panel in the Parts Picker menu.","A questo scopo impiegheremo un pannello solare retrattile di piccole dimensioni, per evitare di appesantire troppo il decollo!
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Sélectionnez le panneau solaire OX-10C dans le menu de sélection des pièces.","A questo scopo impiegheremo un pannello solare retrattile di piccole dimensioni, per evitare di appesantire troppo il decollo!
 
 Il pannello solare OX-10C sarà l'ideale per questa missione!
 
@@ -3356,12 +3356,12 @@ The OX-10C Solar Panel will be perfect for that task!
 The OX-10C Solar Panel will be perfect for that task!
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Select the OX-10C Solar Panel in the Parts Picker menu.",,Localized
-Tutorials/tutorial_4.5.15,Text,,"<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Ora, posiziona il pannello solare OX-10C sullo scafo! (La posizione migliore è sulla fusoliera)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> さあ、コアに「OX-10C ソーラーパネル」を設置しましょう！（側面に設置するのが最適です。）","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> 现在，将OX-10C太阳能板放在核心上！（最好的位置是放在它的侧面。）","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)",,Localized
+Tutorials/tutorial_4.5.15,Text,,"<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Maintenant, placez l'OX-10C sur le noyau ! (le mailleur endroit serait sur le côté).","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Ora, posiziona il pannello solare OX-10C sullo scafo! (La posizione migliore è sulla fusoliera)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> さあ、コアに「OX-10C ソーラーパネル」を設置しましょう！（側面に設置するのが最適です。）","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> 现在，将OX-10C太阳能板放在核心上！（最好的位置是放在它的侧面。）","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)","<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Now, place the OX-10C Solar Panel on the core! (The best place would be on its side.)",,Localized
 Tutorials/tutorial_4.5.16,Text,,"Great! That's all there is to it.
 
-Now our probe will be able to transmit any data it retrieves back to Kerbin using the antenna.","Great! That's all there is to it.
+Now our probe will be able to transmit any data it retrieves back to Kerbin using the antenna.","Génial ! C'est tout ce qu'il y avait à faire.
 
-Now our probe will be able to transmit any data it retrieves back to Kerbin using the antenna.","Ottimo! Tutto qui, niente di più semplice
+Maintenant notre sonde va pouvoir transférer n'importe quelles données qu'elle recoltera vers Kerbin en utilisant l'antenne.","Ottimo! Tutto qui, niente di più semplice
 
 Ora la nostra sonda sarà in grado di trasmettere verso Kerbin tutti i dati raccolti utilizzando l'antenna","Great! That's all there is to it.
 
@@ -3390,16 +3390,16 @@ Now our probe will be able to transmit any data it retrieves back to Kerbin usin
 Now our probe will be able to transmit any data it retrieves back to Kerbin using the antenna.","Great! That's all there is to it.
 
 Now our probe will be able to transmit any data it retrieves back to Kerbin using the antenna.",,Localized
-Tutorials/tutorial_4.5.18_failure_msg,Text,,"Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?",Uhm... Sembra che manchi qualcosa sul nostro nucleo sonda. Vuoi provare di nuovo?,"Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?",うーん、探査機コアに何か足りないものがあるみたいです。もう一度試してみますか？,"Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?",嗯……我们的探测核心似乎少了点什么。再试一次？,"Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?",,Localized
+Tutorials/tutorial_4.5.18_failure_msg,Text,,"Uhmm, our probe core seems to be missing something. Try again?","Euh..., il a l'air de manquer quelque chose à notre noyau de sonde. Essayer encore ?",Uhm... Sembra che manchi qualcosa sul nostro nucleo sonda. Vuoi provare di nuovo?,"Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?",うーん、探査機コアに何か足りないものがあるみたいです。もう一度試してみますか？,"Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?",嗯……我们的探测核心似乎少了点什么。再试一次？,"Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?","Uhmm, our probe core seems to be missing something. Try again?",,Localized
 Tutorials/tutorial_4.5.17,Text,,"Tutorial complete! You have learned:
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> what the difference between a crewed module and a probe core is.
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Essentials for probes.
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> How to make a probe.","Tutorial complete! You have learned:
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> How to make a probe.","Didacticiel complété ! Vous avez appris :
 
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> what the difference between a crewed module and a probe core is.
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Essentials for probes.
-<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> How to make a probe.","Tutorial completato! Hai imparato:
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Quelle est la différence entre un module habité et un noyau de sonde.
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Les essentiels pour une sonde.
+<mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Comment faire une sonde.","Tutorial completato! Hai imparato:
 
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Qual è la differenza tra un modulo con equipaggio e un nucleo sonda
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Gli elementi essenziali per le sonde
@@ -3456,4 +3456,4 @@ Tutorials/tutorial_4.5.17,Text,,"Tutorial complete! You have learned:
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> what the difference between a crewed module and a probe core is.
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> Essentials for probes.
 <mspace=20><voffset=.3em><sprite=""input-useractions"" index=1></voffset></mspace> How to make a probe.",,Localized
-Tutorials/tutorial_4.3.31_failure_msg,Text,,"You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","L'idea potrebbe essere quella giusta, ma atteniamoci al progetto stabilito per questo tutorial! Per favore, riprova","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.",考え方は合っているかもしれませんが、このチュートリアルでは、あらかじめ決めておいたブループリントに沿って進めていきましょう！もう一度試してみてください。,"You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.",你的想法说不定挺好，但请按照本教程的预定步骤来！请再试一次。,"You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.",,Localized
+Tutorials/tutorial_4.3.31_failure_msg,Text,,"You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","Vous avez peut-être la bonne idée, mais restons sur le plan prévu pour ce didacticiel ! Essayez encore s'il vous plaît.","L'idea potrebbe essere quella giusta, ma atteniamoci al progetto stabilito per questo tutorial! Per favore, riprova","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.",考え方は合っているかもしれませんが、このチュートリアルでは、あらかじめ決めておいたブループリントに沿って進めていきましょう！もう一度試してみてください。,"You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.",你的想法说不定挺好，但请按照本教程的预定步骤来！请再试一次。,"You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.","You might have the right idea, but let's stick to our planned blueprint for this tutorial! Please try again.",,Localized
