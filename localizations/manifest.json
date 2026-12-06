@@ -1,5 +1,5 @@
 {
-  "version": "65c073c29c63e279cb8e9f4ccb014b1c8e0e3b680c82314eb63619ff2ff2d942",
+  "version": "067404f9f465be6d188bd3ce49ea2c92c392a225f99b6d65abba3f530918e18b",
   "files": [
     {
       "path": "actiongroups_loc.csv",
@@ -81,7 +81,7 @@
     },
     {
       "path": "ui_flight_loc.csv",
-      "sha256": "4e6e1ab767616b26bd6e057bedfd798b22fec9c150d2a14822a45bac3543128f",
+      "sha256": "2f5ac570f7a9b9e0b44cfb6efaccfb88302c47835f58dbcfae8eaf5e21bbb5bc",
       "bytes": 80393,
       "order": 13
     },
@@ -117,8 +117,8 @@
     },
     {
       "path": "ui_settings_loc.csv",
-      "sha256": "bf15b90bae50750d99369b557e1fcdeab176b05a0f4418f954802ad68f9626a3",
-      "bytes": 499034,
+      "sha256": "0159b5ebc71a0ad3d5be19f7ccef210e36b45df249321f2154d065022610150d",
+      "bytes": 499195,
       "order": 19
     },
     {
