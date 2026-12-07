@@ -176,4 +176,4 @@ Was there anything you were doing prior to the bug occuring?
 You can include additional information if you think it is useful.",,Localized
 Application/Performance/Smoothed,Text,,Smoothed,Lissé,Livellato,Smoothed,Smoothed,平滑化,Smoothed,Smoothed,Сглаженно,平滑,Suavizado,Smoothed,Smoothed,Smoothed,Smoothed,Smoothed,,Localized
 Application/Performance/Realtime,Text,,Realtime,Temps réel,In tempo reale,Realtime,Realtime,リアルタイム,Realtime,Realtime,В режиме реального времени,实时,Tempo real,Realtime,Realtime,Realtime,Realtime,Realtime,,Localized
-Application/Performance/Bottleneck/FrameRateLimited,Text,,Frame limit,Limite de FPS,Limite FPS,Frame limit,Frame limit,FPS制限,Frame limit,Frame limit,Ограничение частоты кадров,帧数限制,Limite de quadros,Frame limit,Frame limit,Frame limit,Frame limit,Frame limit,,Localized
+Application/Performance/Bottleneck/FrameRateLimited,Text,,Frame limit,Limite d'IPS,Limite FPS,Frame limit,Frame limit,FPS制限,Frame limit,Frame limit,Ограничение частоты кадров,帧数限制,Limite de quadros,Frame limit,Frame limit,Frame limit,Frame limit,Frame limit,,Localized
