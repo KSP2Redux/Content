@@ -1,10 +1,10 @@
 {
-  "version": "66bc7e046607541e08c42b74a5c7d9d7e7fafd838f20a50c633a2f340533f5c5",
+  "version": "df79c94099435161f5a7e96fa8f4f61ee104ac2e063a20fc107476cddac8dcf0",
   "files": [
     {
       "path": "actiongroups_loc.csv",
-      "sha256": "b687c766f0126eb6d830075e29eb355c46982b59451efaebbe4cc18f1d8881b4",
-      "bytes": 1134,
+      "sha256": "b185f027c90ab7df6430e02ccbea4623aa8e29457946c96392be3db226768923",
+      "bytes": 1140,
       "order": 0
     },
     {
@@ -27,8 +27,8 @@
     },
     {
       "path": "misc_loc.csv",
-      "sha256": "dcf6b0fd1c318a831b9681c0f4858564f62f821ae61ee459fd558144fbde88c3",
-      "bytes": 32906,
+      "sha256": "c1e2fbdb3c8f854ff60ff98d92262b044af9aaebfb4d61dd6d5369dbee99d298",
+      "bytes": 32921,
       "order": 4
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "path": "parts_loc.csv",
-      "sha256": "4739fad6c27e50135461570d2b6e37b4f5c31f360a74525c549f28ed3b931a52",
-      "bytes": 867105,
+      "sha256": "a6f9f0e0d8db39a5788d452de49d7c6eb11d52bbfbb657120164a89abafd318d",
+      "bytes": 867138,
       "order": 8
     },
     {
@@ -81,8 +81,8 @@
     },
     {
       "path": "ui_flight_loc.csv",
-      "sha256": "749e86d5b09c5d757ed50e83fa2425ea2a56aa5e6531e500552e0c7b70ca8b23",
-      "bytes": 80466,
+      "sha256": "55dfa5d5fccfd8c50c14645291087609a9c7722d73d8f2777af7538ea74347f2",
+      "bytes": 80496,
       "order": 13
     },
     {
@@ -117,8 +117,8 @@
     },
     {
       "path": "ui_settings_loc.csv",
-      "sha256": "0f210c7003db4e13f0110499339693125e388d1a3e91f3818565ab55d21390dc",
-      "bytes": 500872,
+      "sha256": "ce983e91a5e34abb7998c29dc435d22e1744448aaf9d072f528d7fac025b8e70",
+      "bytes": 501884,
       "order": 19
     },
     {
