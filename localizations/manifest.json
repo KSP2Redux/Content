@@ -1,5 +1,5 @@
 {
-  "version": "df79c94099435161f5a7e96fa8f4f61ee104ac2e063a20fc107476cddac8dcf0",
+  "version": "12b6b2bc3fc1d48bf8f81dd6a7db1c103dfd0f7ca514eb3878a50a6f2ba64fc4",
   "files": [
     {
       "path": "actiongroups_loc.csv",
@@ -117,8 +117,8 @@
     },
     {
       "path": "ui_settings_loc.csv",
-      "sha256": "ce983e91a5e34abb7998c29dc435d22e1744448aaf9d072f528d7fac025b8e70",
-      "bytes": 501884,
+      "sha256": "87beead70892e6de24757887a75a4d0800ed90c3973dd7b7247fd2a383d9c7f2",
+      "bytes": 501859,
       "order": 19
     },
     {
